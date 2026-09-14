@@ -89,9 +89,10 @@ The application:
 * supports structured legal analysis and decision-making
 
 The project was developed as part of my Bachelor's thesis and received a **state software registration certificate**.
+🌐 [Live Demo](https://vkr-demo.pages.dev/)
 
 It combines my background in **software engineering and law**.
-🌐 [Live Demo](https://vkr-demo.pages.dev/)
+
 ---
 
 ## 💼 Experience

@@ -44,7 +44,7 @@ The platform is being built to automate communication between businesses and the
 * Authentication and employee accounts
 * Centralized inbox and client conversation management
 
-> Currently in active development.
+🌐 [Live Demo](https://localsecretary-ai.pages.dev/)
 
 ---
 

@@ -25,7 +25,7 @@ Full-stack developer building production web applications, backend services and 
 
 ## 🚀 Featured Projects
 
-### Relodoc
+### 📄 Relodoc
 
 **A practical companion for your next chapter**
 From an appointment date to a prepared package.

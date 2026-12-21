@@ -97,15 +97,6 @@ It combines my background in **software engineering and law**.
 
 ## 💼 Experience
 
-### Software Developer
-
-**Moscow State Conservatory named after P.I. Tchaikovsky**
-`Java` · `Spring Boot` · `MySQL` · `Vue.js` · `REST APIs`
-
-Developing and supporting internal software systems, APIs and data-processing workflows for academic processes.
-
----
-
 ### Frontend Developer · Freelance
 
 **MediaCube.io**

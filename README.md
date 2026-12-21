@@ -12,8 +12,7 @@ Full-stack developer building production web applications, backend services and 
 
 ## 👩‍💻 About Me
 
-* Software Developer with hands-on experience in **Java, Spring Boot, React, TypeScript, Next.js and Vue.js**
-* Working in software development since **2023**
+* Working  since **2023**
 * Experience across **backend, frontend, REST APIs, databases, automation and serverless architecture**
 * Currently building my own **AI-powered SaaS products**
 * Bachelor's degree in **Law**, combining software engineering with strong analytical and research skills
@@ -25,6 +24,19 @@ Full-stack developer building production web applications, backend services and 
 ---
 
 ## 🚀 Featured Projects
+
+### Relodoc
+
+**A practical companion for your next chapter**
+From an appointment date to a prepared package.
+Personalised steps, not an unexplained list of files.
+Dates, apostilles, translations and family documents in context.
+Local pre-check first. Optional expert feedback when requested.
+A PDF inventory and a ZIP ready to take with you.
+
+💻 [Repository](https://github.com/enlizabethS/relodoc)
+
+---
 
 ### 🤖 LocalSecretary AI
 

@@ -29,11 +29,11 @@ Full-stack developer building production web applications, backend services and 
 
 **A practical companion for your next chapter**
 
-*From an appointment date to a prepared package.
-*Personalised steps, not an unexplained list of files.
-*Dates, apostilles, translations and family documents in context.
-*Local pre-check first. Optional expert feedback when requested.
-*A PDF inventory and a ZIP ready to take with you.
+* From an appointment date to a prepared package.
+* Personalised steps, not an unexplained list of files.
+* Dates, apostilles, translations and family documents in context.
+* Local pre-check first. Optional expert feedback when requested.
+* A PDF inventory and a ZIP ready to take with you.
 
 💻 [Repository](https://github.com/enlizabethS/relodoc)
 

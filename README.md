@@ -47,7 +47,7 @@ A serverless wishlist platform where every gift can be reserved only once — wh
 
 A creator builds a beautiful wishlist, publishes one link and sends it to friends. Guests do not need accounts: they choose a gift, reserve it and confirm the reservation through Telegram. Once confirmed, the gift becomes unavailable to everyone else.
 
-🌐 **Live:** `https://velvetwish.lizastepura43.workers.dev`
+🌐 [Live Demo](https://velvetwish.lizastepura43.workers.dev)
 
 ---
 

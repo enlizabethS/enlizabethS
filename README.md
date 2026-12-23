@@ -39,9 +39,9 @@ Full-stack developer building production web applications, backend services and 
 
 ---
 
-# VelvetWish ✦
+### VelvetWish ✦
 
-> **A serverless wishlist platform where every gift can be reserved only once — while the surprise stays a surprise.**
+A serverless wishlist platform where every gift can be reserved only once — while the surprise stays a surprise.
 
 **VelvetWish** is a full-stack wishlist service for birthdays and other special occasions.
 
